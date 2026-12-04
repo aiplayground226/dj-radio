@@ -10,17 +10,19 @@ Product page: [https://www.aiplayground.spot/dj-radio](https://www.aiplayground.
 
 ## Download
 
-The current release is **[DJ Radio v2l](https://github.com/aiplayground226/dj-radio/releases/latest)**.
+The current release is **[DJ Radio v2m](https://github.com/aiplayground226/dj-radio/releases/latest)**.
 
 Stable direct download:
 
-https://github.com/aiplayground226/dj-radio/releases/latest/download/DJ-Radio-v2l.zip
+https://github.com/aiplayground226/dj-radio/releases/latest/download/DJ-Radio-v2m.zip
 
-The SHA-256 of that zip is listed in the release notes. Check it after you download if you want to confirm the file is intact.
+SHA-256: `9f0f17f4774b83f5aeb67856d6cfa31ea6e17dd64da5d80dd38c2d75364dd34f`
+
+Check the hash after you download if you want to confirm the file is intact. It is also listed in the release notes.
 
 ## Install
 
-1. Download `DJ-Radio-v2l.zip` and unzip the `DJ Radio` folder anywhere (Desktop is fine).
+1. Download `DJ-Radio-v2m.zip` and unzip the `DJ Radio` folder anywhere (Desktop is fine).
 2. Double-click **Start DJ Radio.cmd**. A black window opens and your browser opens DJ Radio. **Leave this window open.**
 3. Choose **Start 12-hour free demo** (email only), **Subscribe $5/month**, or **I have a key** (paste the key shown after you pay).
 4. Follow the setup screens. The last one gives you the OBS link and the vote link.
